@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delete</title>
+</head>
+<body>
+    <div class="container">
+        <h1>Are you sure want to delete doctor whose name is {{row.name}} and id is {{row.id}}</h1>
+    <form method="post">
+        {% csrf_token %}
+        <button>Yes</button>
+        <a href="/listd">No</a>
+    </form>
+    </div>
+</body>
+</html>

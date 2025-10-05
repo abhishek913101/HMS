@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="container">
+    <a href="/addp">Add Patients</a>
+    <table border="1">
+    <tr>
+        <th>Name</th>
+        <th>Age</th>
+        <th>Gender</th>
+        <th>Contact</th>
+        <th>Action-1</th>
+        <th>Action-2</th>
+    </tr>
+    {% for row in qs %}
+    <tr>
+        <td>{{row.name}}</td>
+        <td>{{row.age}}</td>
+        <td>{{row.gender}}</td>
+        <td>{{row.contact}}</td>
+        <td><a href="/edit/{{row.id}}/">Edit</a></td>
+        <td><a href="/delete/{{row.id}}/">Delete</a></td>
+    </tr>
+    {% endfor %}
+</table>
+</div>
+
+{% endblock %}

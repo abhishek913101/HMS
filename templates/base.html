@@ -1,0 +1,28 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ems</title>
+    <link rel="stylesheet" href="{% static 'css/base.css' %}">
+</head>
+<body>
+    <div class="menu">
+        <ul>
+        <li><a href="/home">Home</a></li>
+        <li><a href="/addp">Add Patient</a></li>
+        <li><a href="/listp">List Patient</a></li>
+        <li><a href="/addd">Add Doctor</a></li>
+        <li><a href="/listd">List Doctor</a></li>
+        <li><a href="/addap">Make Appointment</a></li>
+        <li><a href="/lista">List Appointment</a></li>
+        <li><a href="/logout">Logout</a></li>
+    </ul>
+    </div>
+    {% block content %}
+
+
+    {% endblock %}
+</body>
+</html>

@@ -1,0 +1,77 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+a{
+    color: lightblue;
+}
+
+.menu{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #7a5B4d;
+    width: 100%;
+    height: 5rem;
+}
+
+ul{
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    list-style: none;
+    gap: 2rem;
+}
+
+li{
+    margin-left: 1rem;
+}
+
+li a{
+    color:  white;
+    text-decoration: none;
+    font-size: 20px;
+}
+
+li a:hover{
+    color: orange;
+    transform: scale(2);
+    transition: 100ms;
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items:  center;
+    width: 100%;
+    background-color: #222222;
+    height: 100vh
+}
+p{
+    color: powderblue;
+    font-size: 24px;
+    text-transform: capitalize;
+}
+table{
+    color: rgb(158, 197, 182);
+    font-size: 18px;
+}
+td{
+    padding: 1rem;  
+}
+input,button, select{
+    padding: 0.5rem;
+    border: none;
+    outline: none;
+    border-radius: 0.6rem;
+    font-size: 18px;
+}
+
+button{
+        background-color: blue;
+        color: white;
+        padding: 0.5rem 1rem;
+}
+

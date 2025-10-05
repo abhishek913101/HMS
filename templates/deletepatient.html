@@ -1,0 +1,15 @@
+{% include "base.html" %}
+{% block content %}
+<body>
+    <div class="container">
+        <p>Are you sure want to delete this patient whose name is {{row.name}} and id is {{row.id}}</p>
+        <br>
+        <form method="post">
+        {% csrf_token %}
+        <button>Yes</button>
+        <a href="/listp">No</a>
+        </form>
+    </div>
+</body>
+</html>
+{% endblock %}
